@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Royal Fashion | Clothing Store</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">ROYAL <span>FASHION</span></div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#products">Collection</a>
+            <a href="#about">About</a>
+            <a href="#contact">Contact</a>
+        </nav>
+
+        <!--<button class="cart-btn" onclick="showCart()">
+            🛒 Cart <span id="cartCount">0</span>
+        </button>-->
+    </header>
+
+
+    <!-- HERO / SLIDER -->
+    <section class="hero" id="home">
+
+        <div class="slider">
+
+            <div class="slide active">
+                <img src="https://images.unsplash.com/photo-1525507119028-ed4c629a60a3?auto=format&fit=crop&w=1400&q=80">
+                <div class="slide-text">
+                    <p>NEW COLLECTION 2026</p>
+                    <h1>Style That Defines You</h1>
+                    <button onclick="scrollToProducts()">Shop Now</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1400&q=80">
+                <div class="slide-text">
+                    <p>PREMIUM COLLECTION</p>
+                    <h1>Look Good. Feel Good.</h1>
+                    <button onclick="scrollToProducts()">Explore</button>
+                </div>
+            </div>
+
+            <div class="slide">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1400&q=80">
+                <div class="slide-text">
+                    <p>FASHION SALE</p>
+                    <h1>Trendy Clothes</h1>
+                    <button onclick="scrollToProducts()">View Collection</button>
+                </div>
+            </div>
+
+        </div>
+
+        <button class="prev" onclick="changeSlide(-1)">❮</button>
+        <button class="next" onclick="changeSlide(1)">❯</button>
+
+        <div class="dots">
+            <span class="dot active-dot" onclick="currentSlide(0)"></span>
+            <span class="dot" onclick="currentSlide(1)"></span>
+            <span class="dot" onclick="currentSlide(2)"></span>
+        </div>
+
+    </section>
+
+
+    <!-- SHOP DETAILS -->
+    <section class="shop-info">
+
+        <div>
+            <span>🏪</span>
+            <h3>Royal Fashion</h3>
+            <p>Premium Clothing Store</p>
+        </div>
+
+        <div>
+            <span>👨‍💼</span>
+            <h3>Owner</h3>
+            <p>Mr. Rahul Sharma</p>
+        </div>
+
+        <div>
+            <span>📍</span>
+            <h3>Location</h3>
+            <p>Main Market, Jhansi</p>
+        </div>
+
+        <div>
+            <span>📞</span>
+            <h3>Call Us</h3>
+            <p>+91 98765 43210</p>
+        </div>
+
+    </section>
+
+
+    <!-- PRODUCTS -->
+    <section class="products-section" id="products">
+
+        <div class="section-heading">
+            <p>OUR COLLECTION</p>
+            <h2>Trending Fashion</h2>
+            <span>Discover our latest clothing collection</span>
+        </div>
+
+
+        <div class="products">
+
+            <!-- PRODUCT 1 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">NEW</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">MEN'S WEAR</p>
+                    <h3>Premium Denim Jacket</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹1,499</strong>
+                        <del>₹1,999</del>
+                    </div>
+
+                    <!--<button onclick="addToCart('Premium Denim Jacket',1499)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 2 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1594633312681-425c7b97ccd1?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">SALE</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">WOMEN'S WEAR</p>
+                    <h3>Elegant Summer Dress</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹1,299</strong>
+                        <del>₹1,799</del>
+                    </div>
+
+                    <!--<button onclick="addToCart('Elegant Summer Dress',1299)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 3 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1610652492500-ded1e7d0c4b6?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">NEW</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">MEN'S WEAR</p>
+                    <h3>Classic White Shirt</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹899</strong>
+                        <del>₹1,199</del>
+                    </div>
+
+                    <!--<button onclick="addToCart('Classic White Shirt',899)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 4 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1551488831-00ddcb6c6bd3?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">20% OFF</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">WOMEN'S WEAR</p>
+                    <h3>Stylish Casual Outfit</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹1,599</strong>
+                        <del>₹1,999</del>
+                    </div>
+
+                   <!--<button onclick="addToCart('Stylish Casual Outfit',1599)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 5 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1627225924765-552d49cf47ad?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">NEW</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">MEN'S WEAR</p>
+                    <h3>Premium Casual T-Shirt</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹699</strong>
+                        <del>₹999</del>
+                    </div>
+
+                    <!--<button onclick="addToCart('Premium Casual T-Shirt',699)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+
+            <!-- PRODUCT 6 -->
+            <div class="product-card">
+
+                <div class="product-image">
+                    <img src="https://images.unsplash.com/photo-1571513800374-df1bbe650e56?auto=format&fit=crop&w=700&q=80">
+
+                    <span class="sale">SALE</span>
+                </div>
+
+                <div class="product-info">
+                    <p class="category">WOMEN'S WEAR</p>
+                    <h3>Modern Fashion Top</h3>
+
+                    <div class="rating">★★★★★</div>
+
+                    <div class="price">
+                        <strong>₹799</strong>
+                        <del>₹1,099</del>
+                    </div>
+
+                    <!--<button onclick="addToCart('Modern Fashion Top',799)">
+                        Add to Cart
+                    </button>-->
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ABOUT -->
+    <section class="about" id="about">
+
+        <div class="about-image">
+            <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?auto=format&fit=crop&w=1000&q=80">
+        </div>
+
+        <div class="about-text">
+            <p>ABOUT OUR STORE</p>
+
+            <h2>Fashion Made For You</h2>
+
+            <p>
+                Welcome to Royal Fashion. We bring you stylish,
+                comfortable and affordable clothes for every occasion.
+                Our collection is specially selected to give you
+                the latest fashion trends.
+            </p>
+
+            <button onclick="scrollToProducts()">Explore Collection</button>
+        </div>
+
+    </section>
+
+
+    <!-- CONTACT -->
+    <section class="contact" id="contact">
+
+        <div class="section-heading">
+            <p>GET IN TOUCH</p>
+            <h2>Visit Our Store</h2>
+        </div>
+
+        <div class="contact-box">
+
+            <div>
+                <h3>🏪 Shop</h3>
+                <p>Royal Fashion</p>
+            </div>
+
+            <div>
+                <h3>👨‍💼 Owner</h3>
+                <p>Mr. Rahul Sharma</p>
+            </div>
+
+            <div>
+                <h3>📞 Phone</h3>
+                <p>+91 98765 43210</p>
+            </div>
+
+            <div>
+                <h3>📍 Address</h3>
+                <p>Main Market, Jhansi, Uttar Pradesh</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <div class="footer-logo">
+            ROYAL <span>FASHION</span>
+        </div>
+
+        <p>© 2026 Royal Fashion. All Rights Reserved.</p>
+
+        <div class="social">
+            Instagram &nbsp; | &nbsp; Facebook &nbsp; | &nbsp; WhatsApp
+        </div>
+
+    </footer>
+
+
+    <!-- CART POPUP -->
+    <div class="cart-popup" id="cartPopup">
+
+        <div class="cart-content">
+
+            <button class="close" onclick="closeCart()">×</button>
+
+            <h2>🛒 Your Cart</h2>
+
+            <div id="cartItems">
+                Your cart is empty.
+            </div>
+
+            <h3 id="cartTotal">Total: ₹0</h3>
+
+            <button class="checkout" onclick="checkout()">
+                Checkout
+            </button>
+
+        </div>
+
+    </div>
+
+
+    <script src="script.js"></script>
+
+</body>
+</html>
